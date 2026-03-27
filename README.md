@@ -1,5 +1,6 @@
 <img width="1915" height="856" alt="Screenshot 2026-03-27 133532" src="https://github.com/user-attachments/assets/5cca26bb-7a1e-4601-8aef-17390e7ba9e5" />
 
+Freighter Wallet Address:- GCVXAASCXUYEBKHWYY2ZZB3KDWKOGSYSYCDQSZZJJNDFPEX6H7654NND
 # 🧾 On-Chain Resume (Soroban Smart Contract)
 
 ## 📌 Project Description
